@@ -23,6 +23,7 @@ import com.github.mikephil.charting.data.Entry
 import com.github.mikephil.charting.data.LineData
 import com.github.mikephil.charting.data.LineDataSet
 import com.github.mikephil.charting.formatter.IndexAxisValueFormatter
+import com.github.mikephil.charting.formatter.ValueFormatter
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -108,7 +109,7 @@ class HistoryFragment : Fragment() {
                     val shortName = SimpleDateFormat("MMM", Locale.getDefault()).format(cal.time)
 
                     trendLabels.add(shortName)
-                    val plotValue = Math.max(0.0, balance).toFloat()
+                    val plotValue = expenseSum.toFloat()
                     trendEntries.add(Entry(month.toFloat(), plotValue))
 
                     if (expenses.isNotEmpty()) {
@@ -231,6 +232,20 @@ class HistoryFragment : Fragment() {
             setDrawAxisLine(false)
             textColor = secondaryTextColor
             textSize = 10f
+            valueFormatter = object : ValueFormatter() {
+                override fun getFormattedValue(value: Float): String {
+                    return if (value >= 1000f) {
+                        val k = value / 1000f
+                        if (k % 1f == 0f) {
+                            "${k.toInt()}k"
+                        } else {
+                            String.format(Locale.getDefault(), "%.1fk", k)
+                        }
+                    } else {
+                        value.toInt().toString()
+                    }
+                }
+            }
         }
         chart.axisRight.isEnabled = false
 

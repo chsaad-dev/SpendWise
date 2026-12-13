@@ -3,13 +3,13 @@
 **Smart. Secure. Simple.**
 Your personal finance companion for Android.
 
-![Kotlin](https://img.shields.io/badge/Kotlin-1.9.0-purple?style=flat&logo=kotlin) ![Android](https://img.shields.io/badge/Android-SDK%2036-green?style=flat&logo=android) [![Download APK](https://img.shields.io/badge/Download-APK%20v1.1.1-brightgreen?style=flat&logo=android)](https://github.com/chsaad-dev/SpendWise/raw/main/apk/SpendWise-v1.1.1-debug.apk) ![License](https://img.shields.io/badge/License-MIT-blue?style=flat)
+![Kotlin](https://img.shields.io/badge/Kotlin-1.9.0-purple?style=flat&logo=kotlin) ![Android](https://img.shields.io/badge/Android-SDK%2036-green?style=flat&logo=android) [![Download APK](https://img.shields.io/badge/Download-APK%20v1.1.2-brightgreen?style=flat&logo=android)](https://github.com/chsaad-dev/SpendWise/raw/main/apk/SpendWise-v1.1.2-debug.apk) ![License](https://img.shields.io/badge/License-MIT-blue?style=flat)
 
 ## Download and Install
 
 Download the latest debug build directly on any Android device running Android 7.0 or higher.
 
-**[Download SpendWise v1.1.1 Debug APK](https://github.com/chsaad-dev/SpendWise/raw/main/apk/SpendWise-v1.1.1-debug.apk)** (~7.6 MB)
+**[Download SpendWise v1.1.2 Debug APK](https://github.com/chsaad-dev/SpendWise/raw/main/apk/SpendWise-v1.1.2-debug.apk)** (~7.6 MB)
 
 ## Overview
 
@@ -22,6 +22,18 @@ SpendWise is a modern, offline-first Android expense tracker built with Material
 | ![Dashboard](docs/screenshots/dashboard.png) | ![Add Expense](docs/screenshots/add_expense.png) | ![Spending Trends](docs/screenshots/analysis.png) |
 | **Reports and Export** | **Reminders and Settings** | **Light and Dark Themes** |
 | ![Reports and Export](docs/screenshots/report.png) | ![Reminders and Settings](docs/screenshots/settings.png) | ![Light and Dark Themes](docs/screenshots/light_dark.png) |
+
+## What is New in v1.1.2
+
+This maintenance release refines the History analytics chart for clearer expense visualization.
+
+**Spending Trends Chart Accuracy**
+
+Updated the monthly Spending Trends LineChart in History to plot total monthly expenses rather than net balance, giving an accurate view of spending over time.
+
+**Compact Y-Axis Formatting**
+
+Added a compact `k` suffix formatter on the Spending Trends chart Y-axis for values 1,000 and above (for example, `14k`) to keep chart labels clean and readable.
 
 ## What is New in v1.1.1
 
@@ -189,6 +201,10 @@ Connect an Android device via USB or start an AVD, then click Run or press Shift
 | JDK | 21 (JetBrains Runtime recommended) |
 
 ## Changelog
+
+**v1.1.2 (December 2026)**
+
+Updated Spending Trends LineChart in History to plot total monthly expenses and added compact k-suffix Y-axis formatting. Version code 8.
 
 **v1.1.1 (November 2026)**
 
